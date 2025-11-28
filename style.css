@@ -1,0 +1,399 @@
+body {
+    background-image: url(imagens/logogeo.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    flex-direction: column;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #9acbdf;
+    
+}
+
+#rodateto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #0f7299;
+    border-radius: 25px;
+    width: fit-content;
+    margin: 20px auto;
+
+}
+
+#barra {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    outline: none;
+    background-color: #379bc4;
+    color: white;
+    width: 180px;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+#barra::placeholder {
+    color: aliceblue;
+    opacity: 0.8;
+}
+
+#barra:hover,
+#barra:focus {
+    background-color: #063041;
+}
+
+.aaa{
+    color: aliceblue;
+    background-color: #379bc4;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+a:hover {
+    background-color: #063041;
+}
+
+#logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.tit {
+    color: #063041;
+    margin-left: 10px;
+   font-size: 3.4em;
+}
+
+.paragrafo {
+    color: #063041;
+    margin-left: 10px;
+    font-size: large;
+}
+
+.banner {
+    background-position: center;
+}
+
+.engajar {
+    margin-left: 10px;
+      color: aliceblue;
+    background-color: #379bc4;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+
+.div2 {
+    display: flex;
+    gap: 95px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 20PX;
+    text-align: center;
+}
+.osppara {
+    font-size: large;
+    color: #000000a1;
+}
+
+.descricao {
+    margin-left: 10px;
+}
+
+.osp img {
+    box-shadow: #ffffff;
+    padding: 5px;
+}
+
+.osp {
+    border: 1px solid rgb(102, 172, 230) ;
+    border-radius: 10px;
+    background-color: #0f7299;
+}
+
+.osp:hover {
+    background-color:  #07678d;
+}
+
+p {
+    border-radius: 10px;
+     font-family: "Share Tech", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rodape {
+    text-align: center;
+}
+
+.icones {
+    display: flex;
+    margin-left: 48%;
+}
+
+.rodapecolor {
+    background-color: #156a8b;
+}
+
+.hrtest {
+    margin-left: none;
+    margin-right: 80%;
+    background-color: #063041;
+    font-size: large;
+    
+}
+
+.divda6 {
+    margin-left: 10%;
+    font-size: large;
+  font-family: "Share Tech", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+
+.h1cor6 {
+    color: #01638a;
+    font-size: 2.1em;
+}
+
+.corfundo {
+    background-color: #9acbdf;
+}
+
+   .bungee-spice-regular {
+  font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.h1doar {
+    background-color: #0f7299;;
+    color: #ffffff;
+    border-radius: 4px;
+    font-size: 2.1em;
+}
+
+.doe { 
+    border-radius: 7px;
+    font-size: 3.1em;
+    background-color: #0f7299;;
+    color: white;
+    background-position: center;
+    margin: 10px auto;
+    width: 90%;
+}
+
+.pdoe {
+    margin-left: 200px;
+    font-size: 1.2em;
+}
+
+#pix {
+    background-color: #5690a7;
+    margin: 10px auto;
+    width: 1000px;
+    border-radius: 7px;
+    text-align: center;
+    box-shadow: white;
+}
+
+.pxfoto {
+    border: px solid blue;
+    border-radius: 7px;
+}
+
+.pxfoto:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(1, 57, 179, 0.233);
+}
+
+.chave7 {
+    font-size: 1.1em;
+    color: #ffffff;
+    background-color: #0f7299;
+    border-radius: 30px;
+}
+
+.textpix {
+    font-size: 1.5em;
+}
+
+.hospitais {
+    display: flex;
+    gap: 98px;
+    margin-left: 30%;
+
+}
+
+.falandohpt:hover {
+      transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(0, 217, 255, 0.233);
+}
+
+.falandohpt {
+    font-size: 1.1em;
+    border: px solid rgba(125, 229, 255, 0.61);
+    border-radius: 1px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.tit44 {
+    background-color:  #0f7299;;
+    font-size: 2.3em;
+    color: white;
+    margin: 10px auto ;
+    width: 1500px;
+    border-radius: 7px;
+}
+
+.bugad {
+    color: #063041;
+    border: 1px solid red;
+    background-color: #07384b;
+}
+
+.maps {
+    text-align: center;
+}
+
+#btnhome {
+    background-color: #063041;
+}
+
+.h1voluntarios {
+    background-color: #01638a;
+    text-align: center;
+    font-size: 2.5em ;
+    color: #ffffff;
+}
+
+.vol1 {
+    text-align: center;
+
+}
+
+.vol {
+     display: flex;
+    justify-content: center;
+    align-items: center;     
+    flex-wrap: wrap;         
+    gap: 25px;
+    padding: 40px 20px;
+    margin: 0 auto;          
+    max-width: 1000px;   
+
+}
+
+.btn2 {
+     color: aliceblue;
+    background-color: #379bc4;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.voltara {
+    margin-left: 10px;
+    margin-bottom: 10px;
+    color: aliceblue;
+    background-color: #379bc4;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.ifra1 {
+    text-align: center;
+    padding: 10px;
+    background-color: #0f7299;
+    margin-left: 220px;
+    margin-right: 220px;
+}
+
+.ifra {
+    text-align: center;
+    padding: 10px;
+   
+
+}
+
+.azulsss {
+   background-color: #9acbdf;
+}
+
+
+.acoes {
+  background-color: #a4d4e6; 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  padding: 40px 20px;
+}
+
+.osp {
+  background: #2289a6; 
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: 0.3s ease-in-out;
+}
+
+.osp img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid #1e6d85;
+}
+
+
+.osp p {
+  color: #eef7fa;
+  padding: 15px;
+  font-size: 0.95em;
+  text-align: justify;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+.osp:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .acoes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .osp {
+    width: 90%;
+  }
+}
+
+.praiah2 {
+    background-color: #2289a6;
+}
